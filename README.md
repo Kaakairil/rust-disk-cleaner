@@ -1,4 +1,4 @@
-# cleaner — Rust disk-cache cleaner (Windows)
+# cleaner → Rust disk-cache cleaner (Windows)
 
 A whitelist-only cache cleaner for Windows, written in Rust while working
 through [Microsoft's RustTraining](https://github.com/microsoft/RustTraining)
